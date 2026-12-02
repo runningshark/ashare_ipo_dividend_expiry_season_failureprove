@@ -1,3 +1,4 @@
 r3/data/
 __pycache__/
 *.pyc
+r3/results/
